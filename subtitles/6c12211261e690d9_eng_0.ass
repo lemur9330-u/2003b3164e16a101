@@ -1,0 +1,426 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.17,0:00:00.92,Default,,0,0,0,,[I'm sure you can do it]
+Dialogue: 0,0:00:00.96,0:00:01.63,Default,,0,0,0,,[I'm a boy who always dreams]
+Dialogue: 0,0:00:01.67,0:00:03.42,Default,,0,0,0,,[That's right even if mommy goes\Nto heaven I'll sacrifice everyone on
+Dialogue: 0,0:00:03.46,0:00:05.21,Default,,0,0,0,,the island to get her back, I've\Nseen that type of thing in anime]
+Dialogue: 0,0:00:05.26,0:00:06.18,Default,,0,0,0,,[Yes but mummy\Nis getting old now]
+Dialogue: 0,0:00:06.22,0:00:07.35,Default,,0,0,0,,[Don't worry, we'll\Nbe together forever]
+Dialogue: 0,0:00:07.42,0:00:12.13,Default,,0,0,0,,Anyone with a brain who gives\Nopinions is the enemy of our peace.
+Dialogue: 0,0:00:12.47,0:00:14.60,Default,,0,0,0,,That’s why we tried\Nto drive the Mori
+Dialogue: 0,0:00:14.64,0:00:17.68,Default,,0,0,0,,family off the island,\Nbut they won’t leave.
+Dialogue: 0,0:00:18.19,0:00:19.82,Default,,0,0,0,,That old man from\Nthe Kirihara family!
+Dialogue: 0,0:00:20.10,0:00:24.23,Default,,0,0,0,,Despite his carefree, short stature,\Nhe’s surprisingly sharp, isn’t he?
+Dialogue: 0,0:00:24.61,0:00:25.49,Default,,0,0,0,,That's right.
+Dialogue: 0,0:00:25.82,0:00:27.74,Default,,0,0,0,,For now, we’re calling Mori’s\Nson a habitual fake suicide case,
+Dialogue: 0,0:00:27.78,0:00:33.62,Default,,0,0,0,,but that Kirihara old man\Nmight have noticed it’s not true.
+Dialogue: 0,0:00:34.33,0:00:36.04,Default,,0,0,0,,Well, there are plenty\Nof ways to handle it.
+Dialogue: 0,0:00:36.66,0:00:40.71,Default,,0,0,0,,The other islanders swallow\Nour words hook, line, and sinker.
+Dialogue: 0,0:00:40.75,0:00:42.17,Default,,0,0,0,,We can fool deceive\Nthem as much as we want.
+Dialogue: 0,0:00:44.71,0:00:45.88,Default,,0,0,0,,What did you hear?
+Dialogue: 0,0:00:46.17,0:00:47.17,Default,,0,0,0,,Tell me.
+Dialogue: 0,0:00:50.22,0:00:51.43,Default,,0,0,0,,Basically...
+Dialogue: 0,0:00:56.27,0:00:59.77,Default,,0,0,0,,The royal family of the island doesn’t\Nchoose the means to become king.
+Dialogue: 0,0:01:00.56,0:01:04.23,Default,,0,0,0,,First, they make people dependent\Nand strip them of their judgment.
+Dialogue: 0,0:01:04.61,0:01:08.41,Default,,0,0,0,,That family are pros at skillfully\Nmanipulating people’s minds to dominate.
+Dialogue: 0,0:01:08.86,0:01:12.36,Default,,0,0,0,,Besides rituals that create\Nunity through strange phenomena.
+Dialogue: 0,0:01:12.87,0:01:15.62,Default,,0,0,0,,They’re especially\Ngood at crafting stories
+Dialogue: 0,0:01:15.66,0:01:17.45,Default,,0,0,0,,that shape people and\Nthings to create unity.
+Dialogue: 0,0:01:17.74,0:01:18.83,Default,,0,0,0,,That’s especially clever.
+Dialogue: 0,0:01:19.41,0:01:24.54,Default,,0,0,0,,And those judged as useless or\Nrude are cornered and eliminated.
+Dialogue: 0,0:01:24.75,0:01:26.59,Default,,0,0,0,,They think it’s\Nfine if they die.
+Dialogue: 0,0:01:27.21,0:01:29.80,Default,,0,0,0,,Among them, the most dangerous\Nare the boss old woman, the
+Dialogue: 0,0:01:29.84,0:01:32.38,Default,,0,0,0,,puppet mama's boy, and the\Nstrong landmine the three of them.
+Dialogue: 0,0:01:32.80,0:01:34.93,Default,,0,0,0,,Our island is more\Ndangerous than I thought.
+Dialogue: 0,0:01:35.10,0:01:37.06,Default,,0,0,0,,Anyway, they're just a\Nbunch of crazy people.
+Dialogue: 0,0:01:37.81,0:01:39.90,Default,,0,0,0,,This is a story about\Nwhat people think.
+Dialogue: 0,0:01:40.85,0:01:42.77,Default,,0,0,0,,What did they do to Mori-Kun?
+Dialogue: 0,0:01:45.06,0:01:48.86,Default,,0,0,0,,I think there have been a lot\Nof victims like that on this island.
+Dialogue: 0,0:01:49.23,0:01:52.82,Default,,0,0,0,,One of the effects of that is that\Nthe 'mermaids' has gotten bigger.
+Dialogue: 0,0:01:53.41,0:01:56.08,Default,,0,0,0,,I didn’t think there were\Nmany spirits on the island.
+Dialogue: 0,0:01:56.16,0:02:00.00,Default,,0,0,0,,But when we arrived at the\Nport, they just stared at us.
+Dialogue: 0,0:02:00.29,0:02:04.00,Default,,0,0,0,,In other words, many people are\Nbeing absorbed by the mermaid.
+Dialogue: 0,0:02:04.17,0:02:04.59,Default,,0,0,0,,[The place where bodies wash ashore]
+Dialogue: 0,0:02:04.58,0:02:06.87,Default,,0,0,0,,[The place where bodies wash ashore]\NThat means there are places where spirits easily gather.
+Dialogue: 0,0:02:06.88,0:02:07.13,Default,,0,0,0,,That means there are places where spirits easily gather.
+Dialogue: 0,0:02:07.59,0:02:10.76,Default,,0,0,0,,The gathered spirits can\Nsometimes merge into one.
+Dialogue: 0,0:02:11.47,0:02:13.51,Default,,0,0,0,,It is a pretty common\Ntheme in ghost stories, isn't it?
+Dialogue: 0,0:02:13.51,0:02:14.84,Default,,0,0,0,,[Target individuals\Nwith weak will]
+Dialogue: 0,0:02:15.26,0:02:18.97,Default,,0,0,0,,By nature, it easily absorbs those\Nwith strong negative emotions.
+Dialogue: 0,0:02:19.81,0:02:22.06,Default,,0,0,0,,To begin with, they’re\Nmasses of regret.
+Dialogue: 0,0:02:22.60,0:02:22.64,Default,,0,0,0,,Yeah, he’s a lonely person.
+Dialogue: 0,0:02:22.64,0:02:23.89,Default,,0,0,0,,Yeah, he’s a lonely person.\N[I wonder if I have any friends I miss you]
+Dialogue: 0,0:02:23.89,0:02:24.10,Default,,0,0,0,,[I wonder if I have any friends I miss you]
+Dialogue: 0,0:02:24.44,0:02:26.57,Default,,0,0,0,,Depending on how it’s\Nhandled, it can absorb
+Dialogue: 0,0:02:27.06,0:02:29.31,Default,,0,0,0,,surrounding spirits and\Neventually lure the living.
+Dialogue: 0,0:02:30.28,0:02:30.41,Default,,0,0,0,,[Doesn't matter if you make friends, negative growth]
+Dialogue: 0,0:02:30.40,0:02:32.28,Default,,0,0,0,,[Doesn't matter if you make friends, negative growth]\NThe weak are especially vulnerable.
+Dialogue: 0,0:02:32.28,0:02:32.41,Default,,0,0,0,,The weak are especially vulnerable.
+Dialogue: 0,0:02:34.07,0:02:36.61,Default,,0,0,0,,That’s how it works. It’s a\Nspiritual hotspot for accidents.
+Dialogue: 0,0:02:36.62,0:02:38.33,Default,,0,0,0,,[The clueless person who\Ndies in the first scene of a movie]
+Dialogue: 0,0:02:38.33,0:02:41.00,Default,,0,0,0,,It’s a place that invites death.
+Dialogue: 0,0:02:41.41,0:02:44.46,Default,,0,0,0,,And this is the most\Nimportant part of the story.
+Dialogue: 0,0:02:45.58,0:02:49.63,Default,,0,0,0,,What did the royal family do\Nto Mori to drive him to the edge?
+Dialogue: 0,0:02:50.71,0:02:53.84,Default,,0,0,0,,Whoa—life whirls in\Nfickle three-day bursts
+Dialogue: 0,0:02:53.84,0:02:57.05,Default,,0,0,0,,If you’re in trouble,\Njust call my name
+Dialogue: 0,0:03:09.11,0:03:14.82,Default,,0,0,0,,Every soul conceals\Na midnight in its depths
+Dialogue: 0,0:03:14.82,0:03:18.74,Default,,0,0,0,,Buried farther —\Ndeeper than deep
+Dialogue: 0,0:03:18.78,0:03:20.57,Default,,0,0,0,,Still we wait for\Na shard of light
+Dialogue: 0,0:03:20.62,0:03:23.50,Default,,0,0,0,,I hurl my whole\Nheart into the fight
+Dialogue: 0,0:03:23.50,0:03:26.63,Default,,0,0,0,,Yet the neighbor’s grass\Nkeeps glowing greener
+Dialogue: 0,0:03:26.62,0:03:32.42,Default,,0,0,0,,I stifle a sneeze at the\Ngulf of dream and real
+Dialogue: 0,0:03:33.80,0:03:36.14,Default,,0,0,0,,Time—only time—
+Dialogue: 0,0:03:36.84,0:03:38.63,Default,,0,0,0,,slips quietly away
+Dialogue: 0,0:03:39.89,0:03:44.10,Default,,0,0,0,,How do I escape\Nthis maze of pain?
+Dialogue: 0,0:03:45.14,0:03:46.68,Default,,0,0,0,,My condolences, friend
+Dialogue: 0,0:03:46.69,0:03:49.57,Default,,0,0,0,,I just long to taste happiness
+Dialogue: 0,0:03:49.61,0:03:52.03,Default,,0,0,0,,Even caked in mud,\Nstill seeking love
+Dialogue: 0,0:03:52.02,0:03:55.36,Default,,0,0,0,,Whoa—no room for sorrow here!
+Dialogue: 0,0:03:55.40,0:03:58.32,Default,,0,0,0,,Hate and\Nhurt—Oppekeppe, be gone!
+Dialogue: 0,0:03:58.32,0:04:02.37,Default,,0,0,0,,By the gods, may\Neveryone touch delight
+Dialogue: 0,0:04:02.37,0:04:03.91,Default,,0,0,0,,Reach out your hand
+Dialogue: 0,0:04:03.95,0:04:06.70,Default,,0,0,0,,Let’s sing of a world like that
+Dialogue: 0,0:04:06.87,0:04:11.08,Default,,0,0,0,,I want to become\Nsomebody’s spark of hope
+Dialogue: 0,0:04:16.17,0:04:19.17,Default,,0,0,0,,And meet the you I’ve yet to see
+Dialogue: 0,0:04:22.10,0:04:22.14,Default,,0,0,0,,As I thought, we should go check on him right away.
+Dialogue: 0,0:04:22.14,0:04:25.35,Default,,0,0,0,,As I thought, we should go check on him right away.\N[Episode 10 - True Value]
+Dialogue: 0,0:04:25.35,0:04:25.52,Default,,0,0,0,,As I thought, we should go check on him right away.
+Dialogue: 0,0:04:26.14,0:04:27.52,Default,,0,0,0,,You'll need a doctor.
+Dialogue: 0,0:04:28.14,0:04:31.52,Default,,0,0,0,,Before that happens, he might be tempted\Nby the mermaid to jump into the sea.
+Dialogue: 0,0:04:31.98,0:04:35.19,Default,,0,0,0,,It’s unclear whether it’s his own\Nwill or the mermaid’s doing anymore.
+Dialogue: 0,0:04:35.53,0:04:38.20,Default,,0,0,0,,That’s why he was\Nwandering around yesterday in
+Dialogue: 0,0:04:38.24,0:04:40.91,Default,,0,0,0,,a place where the sea\Nis clearly visible, right?
+Dialogue: 0,0:04:41.53,0:04:43.78,Default,,0,0,0,,Isn’t that meddling?
+Dialogue: 0,0:04:43.99,0:04:45.83,Default,,0,0,0,,Honestly, I don't know.
+Dialogue: 0,0:04:47.08,0:04:52.96,Default,,0,0,0,,If we do nothing, I know\NYaeko-chan will regret it
+Dialogue: 0,0:04:53.21,0:04:53.54,Default,,0,0,0,,[Essay competition - Yaeko Kirihara]
+Dialogue: 0,0:04:53.54,0:04:56.42,Default,,0,0,0,,[Essay competition - Yaeko Kirihara]\NMeddling. Self-satisfaction. True, that’s right.
+Dialogue: 0,0:04:56.42,0:04:56.59,Default,,0,0,0,,Meddling. Self-satisfaction. True, that’s right.
+Dialogue: 0,0:04:57.21,0:05:00.55,Default,,0,0,0,,But at least I’ve seen enough\Npeople die unnoticed and
+Dialogue: 0,0:05:00.59,0:05:04.22,Default,,0,0,0,,enough people regret without\Nnoticing, to last a lifetime.
+Dialogue: 0,0:05:07.10,0:05:08.23,Default,,0,0,0,,I'll go.
+Dialogue: 0,0:05:08.52,0:05:11.52,Default,,0,0,0,,Yae-chan, take someone with you.
+Dialogue: 0,0:05:11.85,0:05:15.27,Default,,0,0,0,,Even just Maki is fine, or\Nif you don’t mind, I'll come.
+Dialogue: 0,0:05:17.03,0:05:20.03,Default,,0,0,0,,It’s better to act with someone\Nunfamiliar with the island’s norms.
+Dialogue: 0,0:05:20.53,0:05:21.87,Default,,0,0,0,,Just having them\Nthere is enough.
+Dialogue: 0,0:05:24.83,0:05:28.21,Default,,0,0,0,,I’ll stick to my original goal and\Ninvestigate the mermaid further.
+Dialogue: 0,0:05:29.00,0:05:29.08,Default,,0,0,0,,With a face like this, I’m not suited to suddenly go and win someone’s trust."
+Dialogue: 0,0:05:29.08,0:05:34.04,Default,,0,0,0,,With a face like this, I’m not suited to suddenly go and win someone’s trust."\N[Shinigami mask]
+Dialogue: 0,0:05:34.04,0:05:34.37,Default,,0,0,0,,[Shinigami mask]
+Dialogue: 0,0:05:35.21,0:05:37.13,Default,,0,0,0,,Contact us if anything happens.
+Dialogue: 0,0:05:37.63,0:05:39.63,Default,,0,0,0,,Do you get the gist\Nof this sequence?
+Dialogue: 0,0:05:39.84,0:05:41.55,Default,,0,0,0,,Mumma's boys are gross.
+Dialogue: 0,0:05:42.22,0:05:44.31,Default,,0,0,0,,Yeah, that’s pretty much it.
+Dialogue: 0,0:05:44.47,0:05:46.76,Default,,0,0,0,,[Forest]
+Dialogue: 0,0:05:54.73,0:05:56.48,Default,,0,0,0,,There you are, Mori-kun!
+Dialogue: 0,0:05:56.86,0:05:58.53,Default,,0,0,0,,Wait! Don't run away!
+Dialogue: 0,0:06:09.49,0:06:10.66,Default,,0,0,0,,What is this?
+Dialogue: 0,0:06:11.25,0:06:13.63,Default,,0,0,0,,[Ugh] [Hehehe] [Awkward]
+Dialogue: 0,0:06:13.83,0:06:19.54,Default,,0,0,0,,Um...I wasn’t sure how to begin I\Nquietly pulled you into an embrace...
+Dialogue: 0,0:06:19.76,0:06:20.76,Default,,0,0,0,,Can we talk?
+Dialogue: 0,0:06:21.09,0:06:23.51,Default,,0,0,0,,It’s awkward if you don't.
+Dialogue: 0,0:06:24.55,0:06:26.22,Default,,0,0,0,,Sorry, but I won't\Nbeat around the bush.
+Dialogue: 0,0:06:26.85,0:06:28.44,Default,,0,0,0,,Did Yui-chan do\Nsomething to you?
+Dialogue: 0,0:06:28.64,0:06:32.14,Default,,0,0,0,,Uh... why would you think that?
+Dialogue: 0,0:06:32.43,0:06:34.81,Default,,0,0,0,,Just a woman’s intuition.
+Dialogue: 0,0:06:35.31,0:06:38.02,Default,,0,0,0,,These two don’t understand\Nhow things work on this island.
+Dialogue: 0,0:06:38.69,0:06:42.11,Default,,0,0,0,,And that made me realize...\Nsomething’s strange about this island.
+Dialogue: 0,0:06:43.53,0:06:45.95,Default,,0,0,0,,So I thought I’d talk to\Nsomeone who feels the same...
+Dialogue: 0,0:06:46.53,0:06:48.95,Default,,0,0,0,,That’s why I came.\NWhat do you think?
+Dialogue: 0,0:06:53.37,0:06:55.91,Default,,0,0,0,,Every morning, island students\Nboard a ship to go to school.
+Dialogue: 0,0:06:56.92,0:06:59.51,Default,,0,0,0,,Students on the island\Nboard a boat every morning.
+Dialogue: 0,0:07:00.17,0:07:02.42,Default,,0,0,0,,Everyone was kind and gentle.
+Dialogue: 0,0:07:02.55,0:07:04.09,Default,,0,0,0,,You were super popular.
+Dialogue: 0,0:07:04.38,0:07:06.88,Default,,0,0,0,,"Like a boy from a TV\Ndrama came here, they said."
+Dialogue: 0,0:07:07.47,0:07:09.43,Default,,0,0,0,,He looks good cos-playing\Nas this character.
+Dialogue: 0,0:07:09.72,0:07:10.43,Default,,0,0,0,,Exactly.
+Dialogue: 0,0:07:10.93,0:07:12.85,Default,,0,0,0,,I didn't mind either.
+Dialogue: 0,0:07:13.60,0:07:17.23,Default,,0,0,0,,Then I was invited\Nby the island princess.
+Dialogue: 0,0:07:17.65,0:07:17.73,Default,,0,0,0,,I refused.
+Dialogue: 0,0:07:17.73,0:07:18.65,Default,,0,0,0,,I refused.\N[Alrighty] [It's poisonous Archoneita here] [Today we are doing Boogie Crash]
+Dialogue: 0,0:07:18.65,0:07:18.90,Default,,0,0,0,,[Alrighty] [It's poisonous Archoneita here] [Today we are doing Boogie Crash]
+Dialogue: 0,0:07:18.90,0:07:20.90,Default,,0,0,0,,She simply wasn't my type.
+Dialogue: 0,0:07:21.28,0:07:24.91,Default,,0,0,0,,Then there was an\Nincident the company.
+Dialogue: 0,0:07:25.90,0:07:27.57,Default,,0,0,0,,Mori-kun is cute.
+Dialogue: 0,0:07:27.91,0:07:29.16,Default,,0,0,0,,He's kind.
+Dialogue: 0,0:07:31.16,0:07:33.71,Default,,0,0,0,,But Mori-kun is too\Nhandsome, I kinda worry he
+Dialogue: 0,0:07:33.75,0:07:36.04,Default,,0,0,0,,might cheat...like in\Nthat video I saw recently.
+Dialogue: 0,0:07:36.25,0:07:41.09,Default,,0,0,0,,He matches all the traits from\Nthat ‘Signs of a Cheater’ video!
+Dialogue: 0,0:07:42.55,0:07:45.09,Default,,0,0,0,,He’s always surrounded\Nby girls, and with that vibe
+Dialogue: 0,0:07:45.09,0:07:47.55,Default,,0,0,0,,is it really possible\Nhe’s never tried anything.
+Dialogue: 0,0:07:48.05,0:07:52.14,Default,,0,0,0,,We tend to put this ‘good personality’\Nfilter on good-looking guys, right?
+Dialogue: 0,0:07:52.51,0:07:56.39,Default,,0,0,0,,I’m not saying I know anything,\Nokay I’m just talking ‘what ifs,’ alright!
+Dialogue: 0,0:07:56.81,0:08:00.44,Default,,0,0,0,,Mori-kun and Hayashi-kun\Nget along well, don't they?
+Dialogue: 0,0:08:00.44,0:08:01.44,Default,,0,0,0,,Aren't they too close?
+Dialogue: 0,0:08:03.53,0:08:04.07,Default,,0,0,0,,They’re both so pretty, don’t you start thinking maybe it’s real
+Dialogue: 0,0:08:04.07,0:08:07.82,Default,,0,0,0,,They’re both so pretty, don’t you start thinking maybe it’s real\N[Yay]
+Dialogue: 0,0:08:07.82,0:08:08.20,Default,,0,0,0,,[Yay]
+Dialogue: 0,0:08:08.20,0:08:09.78,Default,,0,0,0,,I want to be Hayashi-kun.
+Dialogue: 0,0:08:10.53,0:08:14.24,Default,,0,0,0,,There was a time Mori-kun\Nkind of...came on to me.
+Dialogue: 0,0:08:14.45,0:08:16.45,Default,,0,0,0,,Ah! I properly turned\Nhim down, okay?
+Dialogue: 0,0:08:16.58,0:08:20.42,Default,,0,0,0,,But I was a little surprised\Nbecause he's usually a nice guy.
+Dialogue: 0,0:08:20.54,0:08:26.25,Default,,0,0,0,,Maybe Mori-kun acts like that because\Nhe wants to get along with otaku girls?
+Dialogue: 0,0:08:26.26,0:08:30.60,Default,,0,0,0,,Girls are just totally into him,\Nit’s like he’s a fictional character!
+Dialogue: 0,0:08:31.05,0:08:34.51,Default,,0,0,0,,Yeah, he totally gives off\Nthat trying too hard look.
+Dialogue: 0,0:08:34.52,0:08:37.15,Default,,0,0,0,,There’s no way he’s\Nnot doing it on purpose.
+Dialogue: 0,0:08:42.36,0:08:45.53,Default,,0,0,0,,-Don't talk to me anymore.\N-Don't make a move on, Yui-chan.
+Dialogue: 0,0:08:45.53,0:08:47.53,Default,,0,0,0,,Flirt with the boys more!
+Dialogue: 0,0:08:47.57,0:08:48.99,Default,,0,0,0,,You don’t want to? Isn’t that\Nhomophobic? That's LGBT discrimination.
+Dialogue: 0,0:08:48.99,0:08:49.99,Default,,0,0,0,,[It is gross when he talks to us] [I\Nheard he cheats] [Don't make a move on
+Dialogue: 0,0:08:49.99,0:08:50.99,Default,,0,0,0,,Yui] [You are praised because you\Nare pretty] [Discrimination against LGBT]
+Dialogue: 0,0:08:51.32,0:08:54.91,Default,,0,0,0,,The rumor spread among\Nthe students on the island.
+Dialogue: 0,0:08:55.20,0:08:57.16,Default,,0,0,0,,Eventually, it became\Nthe truth and reached
+Dialogue: 0,0:08:57.20,0:08:59.16,Default,,0,0,0,,even the students\Nfrom outside the island.
+Dialogue: 0,0:08:59.75,0:09:03.55,Default,,0,0,0,,The more I tried to argue, the\Nmore the rumor turned into reality.
+Dialogue: 0,0:09:05.17,0:09:06.84,Default,,0,0,0,,Yui Samejima.
+Dialogue: 0,0:09:09.47,0:09:11.89,Default,,0,0,0,,I was sure she was the cause.
+Dialogue: 0,0:09:12.34,0:09:15.68,Default,,0,0,0,,But I don't recall hearing any rumors\Nabout where it began on this island.
+Dialogue: 0,0:09:17.60,0:09:21.35,Default,,0,0,0,,I never cheated on anyone. In\Nfact, I wasn’t even dating anyone.
+Dialogue: 0,0:09:21.65,0:09:23.32,Default,,0,0,0,,And I never discriminated\Nagainst anyone.
+Dialogue: 0,0:09:23.31,0:09:25.77,Default,,0,0,0,,I didn’t want to deny\Nanyone’s identity or interests.
+Dialogue: 0,0:09:25.82,0:09:30.53,Default,,0,0,0,,But every day, people saw\Nme as something I wasn’t.
+Dialogue: 0,0:09:31.36,0:09:34.53,Default,,0,0,0,,Maybe I was at fault for not being\Nthe version of me that fit their narrative.
+Dialogue: 0,0:09:35.83,0:09:40.04,Default,,0,0,0,,With casual comments and subtle\Nactions that can’t be proven later
+Dialogue: 0,0:09:40.16,0:09:46.79,Default,,0,0,0,,people stir up the crowd\Nand drive others to the edge.
+Dialogue: 0,0:09:47.67,0:09:50.55,Default,,0,0,0,,Mori-kun, I'm going\Nto Tokyo University.
+Dialogue: 0,0:09:50.80,0:09:53.22,Default,,0,0,0,,If you know of any interesting\NVTubers, let me know.
+Dialogue: 0,0:09:53.55,0:09:55.01,Default,,0,0,0,,I’m going to check out\Nthe Game Show too.
+Dialogue: 0,0:09:55.51,0:09:57.93,Default,,0,0,0,,Is that so? That's amazing.
+Dialogue: 0,0:09:58.52,0:10:02.52,Default,,0,0,0,,She was the only one who talked\Nmore about games than the rumors.
+Dialogue: 0,0:10:02.77,0:10:04.77,Default,,0,0,0,,A friend who shared my hobbies.
+Dialogue: 0,0:10:06.44,0:10:10.53,Default,,0,0,0,,Don't leave me behind. Everyone’s idea\Nof me is becoming the same, except mine.
+Dialogue: 0,0:10:11.78,0:10:13.78,Default,,0,0,0,,Then who am I... really?
+Dialogue: 0,0:10:16.58,0:10:16.79,Default,,0,0,0,,[I'm a weak person] [I'm sorry]
+Dialogue: 0,0:10:16.78,0:10:18.99,Default,,0,0,0,,[I'm a weak person] [I'm sorry]\NOver something so trivial... I’m a weak person.
+Dialogue: 0,0:10:18.99,0:10:20.49,Default,,0,0,0,,Over something so trivial... I’m a weak person.
+Dialogue: 0,0:10:20.95,0:10:24.29,Default,,0,0,0,,I'm sorry. No one believes me.
+Dialogue: 0,0:10:24.54,0:10:28.63,Default,,0,0,0,,-Everyone has hard times.\N-You’re handsome, successful, laugh it off
+Dialogue: 0,0:10:28.75,0:10:30.54,Default,,0,0,0,,You don't have to be a joke.
+Dialogue: 0,0:10:30.55,0:10:33.64,Default,,0,0,0,,-You're unreliable.\N-You should try and live.
+Dialogue: 0,0:10:34.55,0:10:34.68,Default,,0,0,0,,People from outside the island are just hard to understand.
+Dialogue: 0,0:10:34.68,0:10:37.06,Default,,0,0,0,,People from outside the island are just hard to understand.\N[It hurts]
+Dialogue: 0,0:10:37.05,0:10:37.22,Default,,0,0,0,,[It hurts]
+Dialogue: 0,0:10:37.26,0:10:37.64,Default,,0,0,0,,You're sensitive, young man. Why do you think that?
+Dialogue: 0,0:10:37.64,0:10:40.68,Default,,0,0,0,,You're sensitive, young man. Why do you think that?\N[It is hard]
+Dialogue: 0,0:10:40.68,0:10:40.76,Default,,0,0,0,,[It is hard]
+Dialogue: 0,0:10:40.97,0:10:42.26,Default,,0,0,0,,I want to die.
+Dialogue: 0,0:10:42.52,0:10:44.52,Default,,0,0,0,,Even though I know I\Nshouldn’t feel that way...
+Dialogue: 0,0:10:44.81,0:10:45.07,Default,,0,0,0,,Hey, hey... On this island... Is it really forbidden to even feel that way?
+Dialogue: 0,0:10:45.06,0:10:49.15,Default,,0,0,0,,Hey, hey... On this island... Is it really forbidden to even feel that way?\N[Don't do it]
+Dialogue: 0,0:10:49.15,0:10:49.23,Default,,0,0,0,,[Don't do it]
+Dialogue: 0,0:10:49.86,0:10:53.95,Default,,0,0,0,,If that's the case, I'm a\Nloser who always wants to die.
+Dialogue: 0,0:10:57.91,0:11:01.41,Default,,0,0,0,,Humans, y’know, they hurt\Npeople without even realizing it.
+Dialogue: 0,0:11:01.41,0:11:03.33,Default,,0,0,0,,[Scratching]
+Dialogue: 0,0:11:03.33,0:11:05.92,Default,,0,0,0,,People just say whatever\Nthe hell they want!
+Dialogue: 0,0:11:06.54,0:11:10.67,Default,,0,0,0,,And me too, I’ve probably\Nsaid stuff without realizing it.
+Dialogue: 0,0:11:11.26,0:11:15.22,Default,,0,0,0,,But humans want to live, and that’s\Nwhy sometimes they want to die.
+Dialogue: 0,0:11:17.22,0:11:19.26,Default,,0,0,0,,I didn't realize that.
+Dialogue: 0,0:11:20.01,0:11:24.01,Default,,0,0,0,,Right? Totally saw it coming.
+Dialogue: 0,0:11:24.64,0:11:26.64,Default,,0,0,0,,You’re such a\Npopular guy, Mori-kun.
+Dialogue: 0,0:11:27.15,0:11:31.15,Default,,0,0,0,,Yeah. For someone new\Nhere, it’s... a blessing, really.
+Dialogue: 0,0:11:32.48,0:11:34.27,Default,,0,0,0,,I didn’t see myself as involved.
+Dialogue: 0,0:11:35.57,0:11:39.45,Default,,0,0,0,,I clung to the position of being an\Nold-timer, and I just... didn’t see it.
+Dialogue: 0,0:11:41.29,0:11:42.67,Default,,0,0,0,,I'm sorry, Mori-kun.
+Dialogue: 0,0:11:48.38,0:11:49.38,Default,,0,0,0,,Thank you...
+Dialogue: 0,0:11:50.38,0:11:52.51,Default,,0,0,0,,By the way, who is this person?
+Dialogue: 0,0:11:52.84,0:11:54.01,Default,,0,0,0,,Oh, of course!
+Dialogue: 0,0:11:54.88,0:11:55.96,Default,,0,0,0,,Nice to meet you!
+Dialogue: 0,0:11:59.22,0:12:02.22,Default,,0,0,0,,Mermaid, legend.\NMermaid, legend.
+Dialogue: 0,0:12:02.35,0:12:04.81,Default,,0,0,0,,I wonder if there are\Nany documents at home.
+Dialogue: 0,0:12:05.02,0:12:07.48,Default,,0,0,0,,After all, we dumped in\Neverything passed down
+Dialogue: 0,0:12:07.52,0:12:10.23,Default,,0,0,0,,for generations, even I\Ndon’t know what’s in here.
+Dialogue: 0,0:12:10.73,0:12:12.73,Default,,0,0,0,,Oh, grandpa, do\Nyou know anything?
+Dialogue: 0,0:12:13.15,0:12:16.45,Default,,0,0,0,,Even I don’t know\Nwhat’s in here.
+Dialogue: 0,0:12:16.86,0:12:19.20,Default,,0,0,0,,Oh, I didn't know\Nthere was such a thing.
+Dialogue: 0,0:12:20.62,0:12:24.58,Default,,0,0,0,,Um, was your father\Nborn in the Meiji era?
+Dialogue: 0,0:12:24.75,0:12:25.75,Default,,0,0,0,,That's amazing.
+Dialogue: 0,0:12:27.83,0:12:31.08,Default,,0,0,0,,My father used to jot\Nthings down constantly,
+Dialogue: 0,0:12:31.59,0:12:34.38,Default,,0,0,0,,he was good at writing\Nessays, just like Yaeko.
+Dialogue: 0,0:12:34.88,0:12:36.47,Default,,0,0,0,,He bought a lot of books too.
+Dialogue: 0,0:12:36.88,0:12:40.18,Default,,0,0,0,,Wow, the first edition of The\NRestaurant with the Most Orders!
+Dialogue: 0,0:12:40.89,0:12:42.89,Default,,0,0,0,,This is a wartime newspaper.
+Dialogue: 0,0:12:43.14,0:12:45.10,Default,,0,0,0,,It has a speech in German!
+Dialogue: 0,0:12:45.39,0:12:49.10,Default,,0,0,0,,This makes the private\Nwarehouse a no-brainer.
+Dialogue: 0,0:12:49.85,0:12:53.60,Default,,0,0,0,,There are also picture books\Nas souvenirs from the island.
+Dialogue: 0,0:12:54.15,0:12:56.40,Default,,0,0,0,,The house really has everything.
+Dialogue: 0,0:12:56.61,0:12:59.57,Default,,0,0,0,,Ah, that one’s from\Nwhen I was a kid.
+Dialogue: 0,0:12:59.86,0:13:01.86,Default,,0,0,0,,Sensei, you can have it.
+Dialogue: 0,0:13:02.28,0:13:03.07,Default,,0,0,0,,Is that okay?
+Dialogue: 0,0:13:03.53,0:13:04.70,Default,,0,0,0,,It's okay, it's okay.
+Dialogue: 0,0:13:04.74,0:13:06.95,Default,,0,0,0,,You're taking care\Nof Yaeko, right?
+Dialogue: 0,0:13:08.46,0:13:11.76,Default,,0,0,0,,My old knapsack came out too!
+Dialogue: 0,0:13:11.88,0:13:14.17,Default,,0,0,0,,I'll give it to Sato-san\Nas a souvenir.
+Dialogue: 0,0:13:16.67,0:13:17.63,Default,,0,0,0,,Nah, come on.
+Dialogue: 0,0:13:17.92,0:13:20.55,Default,,0,0,0,,Grandpa really\Nliked that guy, huh?
+Dialogue: 0,0:13:20.88,0:13:23.88,Default,,0,0,0,,Quit it with the\Nover-friendly boomer vibes.
+Dialogue: 0,0:13:23.93,0:13:27.60,Default,,0,0,0,,Also, he’s not Satou-san\Napparently his name is Mogura-san.
+Dialogue: 0,0:13:28.35,0:13:30.39,Default,,0,0,0,,Mogura sensei, huh?
+Dialogue: 0,0:13:31.98,0:13:36.40,Default,,0,0,0,,By the way, the backpack that\NMogura-san uses looks just like that one.
+Dialogue: 0,0:13:36.57,0:13:38.32,Default,,0,0,0,,Is he really that\Nmuch of a fanatic?
+Dialogue: 0,0:13:44.70,0:13:46.70,Default,,0,0,0,,Can I read this?
+Dialogue: 0,0:13:46.91,0:13:48.91,Default,,0,0,0,,Oh, please, please.
+Dialogue: 0,0:13:52.21,0:13:53.67,Default,,0,0,0,,Mori-kun, are you okay?
+Dialogue: 0,0:13:54.04,0:13:55.63,Default,,0,0,0,,You don't have to push yourself.
+Dialogue: 0,0:13:56.84,0:13:58.18,Default,,0,0,0,,But it’s strange, really.
+Dialogue: 0,0:13:58.63,0:14:01.09,Default,,0,0,0,,I thought there was someone out\Nthere who would understand me.
+Dialogue: 0,0:14:01.55,0:14:04.43,Default,,0,0,0,,Suddenly, I felt like\Nmy head was clearer.
+Dialogue: 0,0:14:05.89,0:14:08.52,Default,,0,0,0,,My parents are helping\Nout with the festival.
+Dialogue: 0,0:14:08.97,0:14:11.01,Default,,0,0,0,,I need to help\Nout a little, too.
+Dialogue: 0,0:14:12.98,0:14:15.40,Default,,0,0,0,,Mori-kun, are\Nyou feeling better?
+Dialogue: 0,0:14:16.65,0:14:17.65,Default,,0,0,0,,That's good.
+Dialogue: 0,0:14:17.69,0:14:19.40,Default,,0,0,0,,Everyone was worried about you.
+Dialogue: 0,0:14:40.76,0:14:41.76,Default,,0,0,0,,[Kya-kya-kya]
+Dialogue: 0,0:14:57.48,0:14:58.06,Default,,0,0,0,,Oh! Mori-kun!
+Dialogue: 0,0:14:58.27,0:14:58.90,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:15:02.82,0:15:04.24,Default,,0,0,0,,It's the Mori family's kid.
+Dialogue: 0,0:15:04.24,0:15:05.41,Default,,0,0,0,,Hey, hey, stop!
+Dialogue: 0,0:15:05.49,0:15:06.66,Default,,0,0,0,,Hey, calm down!
+Dialogue: 0,0:15:06.87,0:15:09.50,Default,,0,0,0,,Don’t run away!
+Dialogue: 0,0:15:09.83,0:15:11.96,Default,,0,0,0,,Something’s pulling me
+Dialogue: 0,0:15:12.45,0:15:14.83,Default,,0,0,0,,Ah, well... maybe this is okay
+Dialogue: 0,0:15:15.50,0:15:17.04,Default,,0,0,0,,At least I was\Nunderstood in the end...
+Dialogue: 0,0:15:17.50,0:15:19.00,Default,,0,0,0,,Maybe if I go like this,
+Dialogue: 0,0:15:19.34,0:15:21.22,Default,,0,0,0,,I won’t be a burden anymore.
+Dialogue: 0,0:15:25.63,0:15:26.63,Default,,0,0,0,,What?
+Dialogue: 0,0:15:30.10,0:15:33.10,Default,,0,0,0,,Crap... I forgot to account\Nfor the weight difference.
+Dialogue: 0,0:15:35.52,0:15:39.23,Default,,0,0,0,,Last night, I was thinking all carefree,\Nabout ‘myself 20 years from now.
+Dialogue: 0,0:15:40.36,0:15:43.53,Default,,0,0,0,,But maybe... there\Nwon’t be a 20 years later
+Dialogue: 0,0:15:48.62,0:15:50.62,Default,,0,0,0,,[Grr]
+Dialogue: 0,0:15:56.54,0:15:56.75,Default,,0,0,0,,In both life and afterlife, Maggy-kun values one thing peace.
+Dialogue: 0,0:15:56.75,0:16:01.80,Default,,0,0,0,,In both life and afterlife, Maggy-kun values one thing peace.\N[Lesser Panda Maggy-kun loves apples!]
+Dialogue: 0,0:16:01.80,0:16:01.84,Default,,0,0,0,,[Lesser Panda Maggy-kun loves apples!]
+Dialogue: 0,0:16:02.55,0:16:06.68,Default,,0,0,0,,He has no interest in winning,\Nbeing first, or having fun.
+Dialogue: 0,0:16:07.30,0:16:10.68,Default,,0,0,0,,To Maggy-kun now, having\Na good host is everything.
+Dialogue: 0,0:16:11.26,0:16:12.76,Default,,0,0,0,,That's it.
+Dialogue: 0,0:16:14.02,0:16:15.48,Default,,0,0,0,,I kinda feel like\Neating an apple
+Dialogue: 0,0:16:16.19,0:16:18.94,Default,,0,0,0,,On the other hand,\Nas a spirit, Magi-kun is
+Dialogue: 0,0:16:18.98,0:16:22.19,Default,,0,0,0,,may actually be more stronger\Nthan Nabeshima Ikebukuro.
+Dialogue: 0,0:16:22.73,0:16:26.53,Default,,0,0,0,,He has talent. The ability to\Nphysically interact with objects is rare
+Dialogue: 0,0:16:26.90,0:16:28.44,Default,,0,0,0,,But a scaredy cat like him\Ndoesn't use that power to attack.
+Dialogue: 0,0:16:28.45,0:16:32.00,Default,,0,0,0,,[Nervousness causes\Nstomach churning]
+Dialogue: 0,0:16:31.99,0:16:37.20,Default,,0,0,0,,So the true extent of his strength... is\Nonly revealed when 'peace' is threatened.
+Dialogue: 0,0:16:51.22,0:16:51.80,Default,,0,0,0,,[Full limit]
+Dialogue: 0,0:16:55.27,0:16:56.27,Default,,0,0,0,,He floated for a moment!
+Dialogue: 0,0:16:56.64,0:16:58.27,Default,,0,0,0,,Fortunately, a strong wind blew.
+Dialogue: 0,0:16:58.52,0:16:59.52,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:17:02.81,0:17:03.81,Default,,0,0,0,,Ah!
+Dialogue: 0,0:17:12.91,0:17:16.12,Default,,0,0,0,,-Call the rescue team and ambulance!\N-Get a fishing boat out, now!
+Dialogue: 0,0:17:16.29,0:17:19.34,Default,,0,0,0,,-Watch out for the reefs!\N-Grab onto something!
+Dialogue: 0,0:17:19.71,0:17:22.21,Default,,0,0,0,,The tides around here are strange.\NEven skilled swimmers need to be careful!
+Dialogue: 0,0:17:22.54,0:17:22.79,Default,,0,0,0,,[Sigh] [Exhales]
+Dialogue: 0,0:17:22.79,0:17:25.88,Default,,0,0,0,,[Sigh] [Exhales]\NNormally, we’d be thrashed by the waves a lot more than this...
+Dialogue: 0,0:17:25.88,0:17:26.55,Default,,0,0,0,,[Sigh] [Exhales]
+Dialogue: 0,0:17:26.55,0:17:27.72,Default,,0,0,0,,[Sigh] [Exhales]\NI'm not drowning.
+Dialogue: 0,0:17:27.71,0:17:27.88,Default,,0,0,0,,[Sigh] [Exhales]
+Dialogue: 0,0:17:27.88,0:17:31.80,Default,,0,0,0,,[Sigh] [Exhales]\NBecause Magi-kun is desperately pushing the water away from my head.
+Dialogue: 0,0:17:31.80,0:17:31.84,Default,,0,0,0,,[Sigh] [Exhales]
+Dialogue: 0,0:17:38.39,0:17:41.73,Default,,0,0,0,,If we ride this current, we\Ncan cling to the Mermaid Rock.
+Dialogue: 0,0:17:46.94,0:17:48.02,Default,,0,0,0,,[Little ear fist]
+Dialogue: 0,0:17:48.03,0:17:49.78,Default,,0,0,0,,The mermaid’s confused too...
+Dialogue: 0,0:17:50.03,0:17:51.49,Default,,0,0,0,,Hang in there, Maggie-kun!
+Dialogue: 0,0:17:52.07,0:17:54.28,Default,,0,0,0,,Yae-chan, please\Ncontact Nekozuku.
+Dialogue: 0,0:17:54.53,0:17:57.74,Default,,0,0,0,,The mermaid’s frustrated from\Nall the unexpected disruptions.
+Dialogue: 0,0:17:57.87,0:17:58.50,Default,,0,0,0,,Right
+Dialogue: 0,0:17:58.79,0:18:01.79,Default,,0,0,0,,This is like a toddler on a full-on\Nmeltdown tantrum at level 100.
+Dialogue: 0,0:18:02.17,0:18:05.01,Default,,0,0,0,,If we don’t act, she’s gonna\Ncause some real damage!
+Dialogue: 0,0:18:08.67,0:18:10.21,Default,,0,0,0,,Are you okay, Mori-kun?
+Dialogue: 0,0:18:13.84,0:18:16.09,Default,,0,0,0,,That fall into the sea... it\Nreally did a number on him.
+Dialogue: 0,0:18:16.64,0:18:21.10,Default,,0,0,0,,But how long would it take to get him to\Na doctor on this island? Hours? Minutes?
+Dialogue: 0,0:18:27.19,0:18:29.40,Default,,0,0,0,,If the blood continues\Nto flow like this...
+Dialogue: 0,0:18:29.61,0:18:31.53,Default,,0,0,0,,It could be dangerous\Nwith passing time.
+Dialogue: 0,0:18:34.53,0:18:35.53,Default,,0,0,0,,Mogura-san!
+Dialogue: 0,0:18:57.60,0:18:58.60,Default,,0,0,0,,Huh?
+Dialogue: 0,0:19:04.52,0:19:07.52,Default,,0,0,0,,Magi! Hold Mori\Ndown just like that!
+Dialogue: 0,0:19:09.32,0:19:11.32,Default,,0,0,0,,Don't move even a millimeter!
+Dialogue: 0,0:19:25.00,0:19:26.00,Default,,0,0,0,,Ah!
+Dialogue: 0,0:19:32.30,0:19:35.01,Default,,0,0,0,,He scraped it just barely along the\Nwound...and managed to channel the flame in.
+Dialogue: 0,0:19:37.76,0:19:38.43,Default,,0,0,0,,Oh...
+Dialogue: 0,0:19:38.97,0:19:41.51,Default,,0,0,0,,That would be amazing if\Nit was in a manga or anime.
+Dialogue: 0,0:19:41.52,0:19:45.02,Default,,0,0,0,,But after meeting him, this moment\Nwas probably where I felt it the most.
+Dialogue: 0,0:19:47.52,0:19:50.61,Default,,0,0,0,,Mogura, what even are you?
+Dialogue: 0,0:19:51.07,0:19:54.32,Default,,0,0,0,,But no he saved us. Being\Nscared of him would be wrong.
+Dialogue: 0,0:19:55.28,0:19:57.82,Default,,0,0,0,,Hey! Make sure you\Nretrieve the arrowhead!
+Dialogue: 0,0:19:57.95,0:20:00.49,Default,,0,0,0,,It's dangerous if a\Nfish or bird swallows it!
+Dialogue: 0,0:20:00.83,0:20:04.00,Default,,0,0,0,,Even in this situation,\Nnoticing that is pretty weird.
+Dialogue: 0,0:20:08.21,0:20:11.63,Default,,0,0,0,,The island’s...... passed\Ndown through generations
+Dialogue: 0,0:20:12.46,0:20:13.55,Default,,0,0,0,,from my mother’s side...
+Dialogue: 0,0:20:13.80,0:20:15.93,Default,,0,0,0,,a sacred festival...
+Dialogue: 0,0:20:16.43,0:20:17.97,Default,,0,0,0,,this arrow...
+Dialogue: 0,0:20:18.39,0:20:20.39,Default,,0,0,0,,A villager fell into the sea.
+Dialogue: 0,0:20:20.85,0:20:23.14,Default,,0,0,0,,You should be be\Nthe first one to jump in.
+Dialogue: 0,0:20:23.64,0:20:26.31,Default,,0,0,0,,Hey, guest, you're overstepping.
+Dialogue: 0,0:20:26.52,0:20:29.52,Default,,0,0,0,,I’ve been watching you\Nbecause you seem suspicious...
+Dialogue: 0,0:20:29.98,0:20:33.65,Default,,0,0,0,,Oh? Did you listen\Nto your mother? Boy!
+Dialogue: 0,0:20:34.11,0:20:36.24,Default,,0,0,0,,While we are at it,\NI know everything.
+Dialogue: 0,0:20:36.70,0:20:40.20,Default,,0,0,0,,Mama’s boy geezer,\Nvicious brat, ugly hag.
+Dialogue: 0,0:20:40.62,0:20:44.17,Default,,0,0,0,,Won’t mean much to say this now,\Nbut I’ll still say something reasonable.
+Dialogue: 0,0:20:44.66,0:20:46.41,Default,,0,0,0,,Even so, you’re the\Npresident, old man.
+Dialogue: 0,0:20:47.79,0:20:49.25,Default,,0,0,0,,What are you?
+Dialogue: 0,0:20:49.67,0:20:50.67,Default,,0,0,0,,What did you do with that arrow?
+Dialogue: 0,0:20:50.92,0:20:52.46,Default,,0,0,0,,What''s with that lamp?
+Dialogue: 0,0:20:53.30,0:20:54.93,Default,,0,0,0,,Did you do something\Nto the Mori boy?
+Dialogue: 0,0:20:55.21,0:20:58.38,Default,,0,0,0,,Why is the other one\Nunharmed? That's strange!
+Dialogue: 0,0:20:58.76,0:21:01.30,Default,,0,0,0,,For a puppet, you’re\Nawfully calm and clever.
+Dialogue: 0,0:21:02.10,0:21:03.27,Default,,0,0,0,,You're useless.
+Dialogue: 0,0:21:03.76,0:21:05.43,Default,,0,0,0,,You’ve got a sharp tongue, quick\Nthinking and are dangerous too.
+Dialogue: 0,0:21:06.02,0:21:08.94,Default,,0,0,0,,Is that a big filleting knife?
+Dialogue: 0,0:21:09.35,0:21:10.89,Default,,0,0,0,,You’re not exactly\Nleaving openings.
+Dialogue: 0,0:21:11.06,0:21:12.77,Default,,0,0,0,,Trained in some\Nmartial art, right?
+Dialogue: 0,0:21:13.23,0:21:14.77,Default,,0,0,0,,You’ve clearly got\Na fine upbringing.
+Dialogue: 0,0:21:15.15,0:21:17.57,Default,,0,0,0,,Even your looks are\Nsharp for your age.
+Dialogue: 0,0:21:18.24,0:21:21.28,Default,,0,0,0,,If only you weren’t still nursing\Nfrom mama, you’d be quite the man!
+Dialogue: 0,0:21:21.70,0:21:25.66,Default,,0,0,0,,But really, a showdown\Nbetween a dude and a grandpa?
+Dialogue: 0,0:21:26.20,0:21:27.20,Default,,0,0,0,,That’s just an ugly\Nscene to look at.
+Dialogue: 0,0:21:27.91,0:21:30.87,Default,,0,0,0,,That old hag of a boss\Nand that landmine of a girl.
+Dialogue: 0,0:21:31.29,0:21:35.00,Default,,0,0,0,,Seriously, if this were a manga or\Nanime, there’s no way they’d gain fans.
+Dialogue: 0,0:21:35.42,0:21:38.51,Default,,0,0,0,,At least give us a hot young\Nboss if you want support.
+Dialogue: 0,0:21:39.22,0:21:41.39,Default,,0,0,0,,Don't insult my family!
+Dialogue: 0,0:21:41.68,0:21:42.72,Default,,0,0,0,,Family, huh!
+Dialogue: 0,0:21:44.89,0:21:44.97,Default,,0,0,0,,I’m pretty sure it was written like this...
+Dialogue: 0,0:21:44.97,0:21:45.97,Default,,0,0,0,,I’m pretty sure it was written like this...\N[Head of a baby, body of a woman and
+Dialogue: 0,0:21:45.97,0:21:46.68,Default,,0,0,0,,I’m pretty sure it was written like this...\Ntail of fish and the voice of a woman]
+Dialogue: 0,0:21:46.68,0:21:46.97,Default,,0,0,0,,tail of fish and the voice of a woman]
+Dialogue: 0,0:21:47.39,0:21:49.14,Default,,0,0,0,,Head is like a baby...
+Dialogue: 0,0:21:51.23,0:21:52.61,Default,,0,0,0,,Body is womanly...
+Dialogue: 0,0:21:55.40,0:21:58.19,Default,,0,0,0,,She lures men with her voice,\Nthen drags them into the sea...
+Dialogue: 0,0:22:00.24,0:22:04.79,Default,,0,0,0,,So this Ugly Mermaid,\Nthat’s your family, isn’t it!
+Dialogue: 0,0:22:12.79,0:22:16.13,Default,,0,0,0,,Hey. Tasteless.
+Dialogue: 0,0:22:16.13,0:22:19.97,Default,,0,0,0,,A faith vessel swarmed\Nwith conductors,
+Dialogue: 0,0:22:19.97,0:22:22.51,Default,,0,0,0,,ha—won't even bend.
+Dialogue: 0,0:22:23.43,0:22:27.73,Default,,0,0,0,,This town's nature just\Nempty boasts clashing.
+Dialogue: 0,0:22:27.76,0:22:28.85,Default,,0,0,0,,Ah, what should I do?
+Dialogue: 0,0:22:28.85,0:22:30.06,Default,,0,0,0,,Now that I see your true form—
+Dialogue: 0,0:22:30.06,0:22:32.40,Default,,0,0,0,,what's opened can't be shut,
+Dialogue: 0,0:22:32.44,0:22:34.32,Default,,0,0,0,,those days won't return.
+Dialogue: 0,0:22:34.31,0:22:36.02,Default,,0,0,0,,Between existence and illusion,
+Dialogue: 0,0:22:36.06,0:22:37.90,Default,,0,0,0,,still trapped in\Na sleeping home,
+Dialogue: 0,0:22:37.90,0:22:39.65,Default,,0,0,0,,prayers and souls never freed.
+Dialogue: 0,0:22:39.69,0:22:41.86,Default,,0,0,0,,A story too heavy for words.
+Dialogue: 0,0:22:48.66,0:22:52.25,Default,,0,0,0,,Fly, all jumbled up.
+Dialogue: 0,0:22:52.25,0:22:55.21,Default,,0,0,0,,Drenched in drunkenness,
+Dialogue: 0,0:22:55.21,0:22:57.71,Default,,0,0,0,,stumble beyond—
+Dialogue: 0,0:22:57.71,0:22:59.59,Default,,0,0,0,,Even the world's knights
+Dialogue: 0,0:22:59.59,0:23:03.55,Default,,0,0,0,,can't look away now,
+Dialogue: 0,0:23:03.59,0:23:04.76,Default,,0,0,0,,just grit your teeth.
+Dialogue: 0,0:23:04.80,0:23:06.84,Default,,0,0,0,,Everything, down to the heart,
+Dialogue: 0,0:23:06.85,0:23:09.69,Default,,0,0,0,,shattered beyond repair.
+Dialogue: 0,0:23:09.72,0:23:12.01,Default,,0,0,0,,Let's all fade away.
+Dialogue: 0,0:23:12.06,0:23:14.10,Default,,0,0,0,,Even a pathless illusion—
+Dialogue: 0,0:23:14.10,0:23:18.31,Default,,0,0,0,,I won't let go of your hand.
+Dialogue: 0,0:23:18.32,0:23:20.86,Default,,0,0,0,,Ah, how dull.
+Dialogue: 0,0:23:21.61,0:23:25.41,Default,,0,0,0,,A vessel stuffed\Nwith hollow landlords,
+Dialogue: 0,0:23:25.41,0:23:28.00,Default,,0,0,0,,ha—futile.
+Dialogue: 0,0:23:28.91,0:23:33.12,Default,,0,0,0,,This town's slope—where\Nprayers collide.
+Dialogue: 0,0:23:35.62,0:23:39.75,Default,,0,0,0,,[EP 11 - Mermaid and the Cat]
